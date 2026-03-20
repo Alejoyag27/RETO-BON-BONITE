@@ -1,0 +1,8 @@
+"Story","Title","Result","Date","Stability","Duration (s)"
+"Navegación por categorías","Visualizar productos disponibles por categoría","PENDING","2026-03-19T15:53:32.5903036-05:00[America/Bogota]","0.0","40.2"
+"Compra de productos","Agregar producto al carrito","ERROR","2026-03-20T07:56:06.4120742-05:00[America/Bogota]","0.0","3.46"
+"Compra de productos por categorías","Agregar producto al carrito desde diferentes categorías","SUCCESS","2026-03-20T08:17:59.4913849-05:00[America/Bogota]","0.0","112.56"
+"Inicio de sesión en Bonite","Inicio de sesión exitoso","SUCCESS","2026-03-19T14:47:14.82263-05:00[America/Bogota]","0.0","16.05"
+"Login de usuario","Login exitoso","SUCCESS","2026-03-19T17:30:46.4112638-05:00[America/Bogota]","0.0","15.69"
+"Login de usuario","Modificar datos del usuario","SUCCESS","2026-03-19T17:31:02.2709683-05:00[America/Bogota]","0.0","17.52"
+"Registro de usuario en bonite","Registro exitoso de usuario","SUCCESS","2026-03-19T16:34:14.5595734-05:00[America/Bogota]","0.0","17.81"
