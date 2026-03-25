@@ -20,6 +20,7 @@ public class AgregarProducto implements Task {
             js.executeScript("document.querySelector('#cookiescript_injected')?.remove();");
         } catch (Exception e) {}
         try { Thread.sleep(2000); } catch (Exception e) {}
+
         js.executeScript("arguments[0].scrollIntoView(true);", BTN_AGREGAR_CARRITO.resolveFor(actor));
         js.executeScript("arguments[0].click();", BTN_AGREGAR_CARRITO.resolveFor(actor));
     }

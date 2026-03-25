@@ -1,3 +1,4 @@
+# Alejandro Ayala
 # language: es
 @CateoriasProductos
 Característica: Compra por categorías

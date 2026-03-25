@@ -12,7 +12,7 @@ public class MensajeRegistro implements Question<Boolean> {
         return Text.of(TEXTO_BIENVENIDA).answeredBy(actor).contains("Hola");
     }
 
-    public static MensajeLogin exitoso() {
-        return new MensajeLogin();
+    public static MensajeRegistro exitoso() {
+        return new MensajeRegistro();
     }
 }

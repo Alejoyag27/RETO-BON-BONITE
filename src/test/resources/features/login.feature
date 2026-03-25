@@ -8,7 +8,7 @@ Característica: Login de usuario
     Dado que "Usuario" inicia sesion en el sitio web bonite
     Cuando el usuario inicia sesión con credenciales:
       | identificacion | password |
-      | 1007773368     | Alejoyag27*   |
+      | 1007681823     | Tatiana27*   |
     Entonces el usuario debería ver su cuenta correctamente
 
   @EditarPerfil

@@ -54,7 +54,7 @@ public class ComprarPorCategoria implements Task {
                         BTN_CERRAR_MODAL.resolveFor(actor).click();
                         Thread.sleep(500);
 
-                        continue; // 🔥 intenta siguiente talla
+                        continue;
                     }
 
                     tallaSeleccionada = true;

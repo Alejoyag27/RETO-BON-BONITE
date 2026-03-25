@@ -10,5 +10,5 @@ Característica: Registro de usuario en bonite
   Escenario: Registro exitoso de usuario
     Cuando el usuario se registra con los siguientes datos:
       | identificacion | nombre   | apellido | email            | password |
-      | 1007773368     | Alejandro| Ayala    | alejitoayalas2015@gmail.com   | Alejoyag27*   |
+      | 1007681823     | Tatiana | Dinas    | dtatianadmora@gmail.com   | Tatiana27*  |
     Entonces debería ver el mensaje "Registro exitoso"

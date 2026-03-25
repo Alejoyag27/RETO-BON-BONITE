@@ -44,7 +44,7 @@ public class LoginStepDefinition {
     @Cuando("el usuario modifica sus datos personales")
     public void modificarDatos() {
         alejandro.attemptsTo(
-                EditarPerfil.conDatos("Luis", "Ayala")
+                EditarPerfil.conDatos("Dorys", "Mora")
         );
     }
 
