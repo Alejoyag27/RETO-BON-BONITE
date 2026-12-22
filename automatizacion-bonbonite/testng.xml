@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite Bon-Bonite">
+    <test name="Regresion" preserve-order="true">
+        <classes>
+            <class name="com.bonbonite.tests.RegistroTest"/>
+            <class name="com.bonbonite.tests.CompraTest"/>
+            <class name="com.bonbonite.tests.ModulosTest"/>
+        </classes>
+    </test>
+</suite>
