@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="1" name="Login de usuario" skipped="0" tests="1" time="20.11" timestamp="2026-03-19 05:13:27"><testcase name="Modificar datos del usuario"><failure message="Expected perfil actualizado&#13;&#10;Expected: is &lt;true&gt;&#13;&#10;     but: was &lt;false&gt;" type="java.lang.AssertionError">Expected perfil actualizado&#13;
-Expected: is &lt;true&gt;&#13;
-     but: was &lt;false&gt;</failure><system-err>Expected perfil actualizado&#13;
-Expected: is &lt;true&gt;&#13;
-     but: was &lt;false&gt;&#13;
-co.com.screenplay.bonite.stepdefinitions.LoginStepDefinition.validarActualizacion(LoginStepDefinition.java:56)&#13;
-✽.los datos se actualizan correctamente(file:///C:/Users/aleji/IdeaProjects/bonite-automation/src/test/resources/features/login.feature:21)&#13;
-</system-err></testcase></testsuite>
